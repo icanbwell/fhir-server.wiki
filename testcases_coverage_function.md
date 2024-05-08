@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Test cases coverage [Function]","message":"64.68"}
+{"schemaVersion":1,"label":"Test cases coverage [Function]","message":"66.4"}
